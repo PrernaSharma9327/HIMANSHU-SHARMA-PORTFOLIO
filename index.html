@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Himanshu R. Sharma — Procurement &amp; Supply Chain Leader</title>
+<meta name="description" content="Himanshu R. Sharma — Procurement Manager specializing in strategic sourcing, category management and cost optimization across FMCG and manufacturing." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#132038;
+    --ink-soft:#4C5C74;
+    --ink-faint:#7C8AA0;
+    --paper:#EEF1F0;
+    --paper-raised:#FFFFFF;
+    --line:#D7DCE2;
+    --amber:#C1861A;
+    --amber-deep:#96690F;
+    --amber-tint:#F6E8CE;
+    --forest:#3F6B57;
+    --forest-deep:#2C4C3E;
+    --forest-tint:#DDEAE3;
+    --white:#FFFFFF;
+    --radius:3px;
+    --maxw:1120px;
+    --shadow-sm:0 1px 2px rgba(19,32,56,0.06);
+    --shadow-md:0 10px 30px -12px rgba(19,32,56,0.18);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter', -apple-system, sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+
+  ::selection{background:var(--amber-tint); color:var(--amber-deep);}
+
+  /* ---------- utility ---------- */
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 40px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--amber-deep);
+    font-weight:500;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:18px; height:1px; background:var(--amber-deep);
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  .reveal{
+    opacity:0;
+    transform:translateY(18px);
+    transition:opacity 0.7s cubic-bezier(.2,.7,.2,1), transform 0.7s cubic-bezier(.2,.7,.2,1);
+  }
+  .reveal.in{opacity:1; transform:translateY(0);}
+  .reveal.d1{transition-delay:0.08s;}
+  .reveal.d2{transition-delay:0.16s;}
+  .reveal.d3{transition-delay:0.24s;}
+
+  @media (max-width:640px){ .wrap{padding:0 22px;} }
+
+  /* ---------- header / nav ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(238,241,240,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:20px 40px; max-width:var(--maxw); margin:0 auto;
+  }
+  .nav-mark{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700; font-size:18px; letter-spacing:0.01em;
+    display:flex; align-items:center; gap:10px;
+  }
+  .nav-mark .mark-badge{
+    width:30px; height:30px; border-radius:50%;
+    background:linear-gradient(135deg, var(--amber) 0%, var(--forest) 130%);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--white); font-size:13px; font-weight:700;
+  }
+  .nav-links{display:flex; gap:30px; list-style:none; margin:0; padding:0;}
+  .nav-links a{
+    text-decoration:none; font-size:13px; font-weight:500;
+    color:var(--ink-soft); letter-spacing:0.02em;
+    padding-bottom:3px; border-bottom:1px solid transparent;
+    transition:color 0.2s, border-color 0.2s;
+  }
+  .nav-links a:hover{color:var(--ink); border-color:var(--amber);}
+  .nav-cta{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px; font-weight:500;
+    background:var(--ink); color:var(--paper-raised);
+    padding:10px 18px; border-radius:var(--radius);
+    text-decoration:none; letter-spacing:0.03em;
+    transition:background 0.2s, transform 0.2s;
+  }
+  .nav-cta:hover{background:var(--amber-deep); transform:translateY(-1px);}
+  @media (max-width:800px){ .nav-links{display:none;} }
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:100px 0 70px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+    overflow:hidden;
+    background:
+      radial-gradient(circle at 88% -10%, rgba(193,134,26,0.16) 0%, transparent 45%),
+      radial-gradient(circle at -5% 110%, rgba(63,107,87,0.14) 0%, transparent 45%);
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.35fr 0.9fr;
+    gap:56px;
+    align-items:start;
+  }
+  .hero-kicker{
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:22px;
+  }
+  .hero-kicker .dot{
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 4px var(--amber-tint);
+  }
+  h1{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700;
+    font-size:clamp(36px, 5vw, 58px);
+    line-height:1.06;
+    margin:0 0 18px;
+    letter-spacing:-0.015em;
+  }
+  h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg, var(--amber-deep), var(--forest-deep));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero-role{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:14.5px;
+    color:var(--ink-soft);
+    margin:0 0 26px;
+    letter-spacing:0.01em;
+  }
+  .hero-summary{
+    max-width:600px;
+    font-size:16.5px;
+    color:var(--ink-soft);
+    margin:0 0 34px;
+  }
+  .hero-summary strong{color:var(--ink); font-weight:600;}
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px;}
+  .btn-primary{
+    background:var(--ink); color:var(--white);
+    padding:14px 26px; border-radius:var(--radius);
+    text-decoration:none; font-size:14px; font-weight:500;
+    display:inline-flex; align-items:center; gap:8px;
+    transition:transform 0.2s, background 0.2s, box-shadow 0.2s;
+    box-shadow:var(--shadow-sm);
+  }
+  .btn-primary:hover{background:var(--amber-deep); transform:translateY(-2px); box-shadow:var(--shadow-md);}
+  .btn-secondary{
+    border:1px solid var(--line); color:var(--ink); background:var(--paper-raised);
+    padding:13px 26px; border-radius:var(--radius);
+    text-decoration:none; font-size:14px; font-weight:500;
+    transition:border-color 0.2s, background 0.2s, transform 0.2s;
+  }
+  .btn-secondary:hover{border-color:var(--forest); background:var(--forest-tint); transform:translateY(-2px);}
+
+  /* hero side card */
+  .hero-card{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:28px;
+    box-shadow:var(--shadow-md);
+    position:relative;
+  }
+  .hero-card::before{
+    content:"CURRENT MANDATE";
+    position:absolute; top:-11px; left:24px;
+    background:var(--ink); color:var(--paper-raised);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10px; letter-spacing:0.14em;
+    padding:4px 10px; border-radius:2px;
+  }
+  .hero-card-row{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:13px 0; border-bottom:1px dashed var(--line);
+  }
+  .hero-card-row:last-child{border-bottom:none;}
+  .hero-card-label{font-size:12.5px; color:var(--ink-faint); letter-spacing:0.01em;}
+  .hero-card-value{font-family:'IBM Plex Mono', monospace; font-size:15px; font-weight:600; color:var(--ink);}
+  .hero-card-value.amber{color:var(--amber-deep);}
+  .hero-card-value.forest{color:var(--forest-deep);}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-card{margin-top:8px;}
+  }
+
+  /* ---------- KPI ticker strip ---------- */
+  .ticker{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    background:var(--paper-raised);
+    margin-top:56px;
+    box-shadow:var(--shadow-sm);
+  }
+  .ticker-cell{
+    padding:24px 22px;
+    border-right:1px solid var(--line);
+    position:relative;
+    transition:background 0.25s;
+  }
+  .ticker-cell:hover{background:var(--amber-tint);}
+  .ticker-cell:nth-child(even):hover{background:var(--forest-tint);}
+  .ticker-cell:last-child{border-right:none;}
+  .ticker-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:30px; font-weight:600; color:var(--amber-deep);
+    display:block; margin-bottom:5px;
+    letter-spacing:-0.02em;
+  }
+  .ticker-cell:nth-child(even) .ticker-num{color:var(--forest-deep);}
+  .ticker-label{
+    font-size:12px; color:var(--ink-soft);
+    letter-spacing:0.01em;
+  }
+  @media (max-width:700px){
+    .ticker{grid-template-columns:repeat(2,1fr);}
+    .ticker-cell:nth-child(2){border-right:none;}
+    .ticker-cell:nth-child(2n){border-right:none;}
+  }
+
+  /* ---------- section shell ---------- */
+  section{padding:90px 0;}
+  section.alt{background:var(--paper-raised); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .section-head{margin-bottom:52px; max-width:640px;}
+  .section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+  .section-head .eyebrow{margin-bottom:12px;}
+  h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:clamp(27px,3.4vw,36px);
+    font-weight:600;
+    margin:0 0 14px;
+    letter-spacing:-0.01em;
+  }
+  .section-head p{color:var(--ink-soft); font-size:15.5px; margin:0;}
+
+  /* ---------- milestone cards ---------- */
+  .milestone-grid{
+    display:grid; grid-template-columns:repeat(4, 1fr); gap:20px;
+  }
+  .milestone-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:26px 22px;
+    transition:transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  }
+  section.alt .milestone-card{background:var(--paper);}
+  .milestone-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:var(--amber);}
+  .milestone-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px; color:var(--ink-faint);
+    letter-spacing:0.08em;
+    margin-bottom:14px;
+    display:block;
+  }
+  .milestone-card h3{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:16px; font-weight:600; margin:0 0 10px;
+  }
+  .milestone-card p{font-size:13.5px; color:var(--ink-soft); margin:0; line-height:1.55;}
+  .milestone-card strong{color:var(--ink); font-family:'IBM Plex Mono',monospace; font-weight:600;}
+  @media (max-width:920px){ .milestone-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:560px){ .milestone-grid{grid-template-columns:1fr;} }
+
+  /* ---------- spend allocation (symmetric quad) ---------- */
+  .spend-grid{
+    display:grid; grid-template-columns:repeat(4,1fr);
+    border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
+  }
+  .spend-cell{
+    padding:34px 24px;
+    text-align:center;
+    border-right:1px solid var(--line);
+    background:var(--paper-raised);
+    position:relative;
+  }
+  .spend-cell:last-child{border-right:none;}
+  .spend-bar{
+    width:100%; height:5px; border-radius:4px;
+    background:var(--line);
+    margin-bottom:20px;
+    overflow:hidden;
+  }
+  .spend-bar span{display:block; height:100%; border-radius:4px;}
+  .spend-cell:nth-child(1) .spend-bar span{width:88%; background:var(--amber);}
+  .spend-cell:nth-child(2) .spend-bar span{width:70%; background:var(--forest);}
+  .spend-cell:nth-child(3) .spend-bar span{width:52%; background:var(--amber-deep);}
+  .spend-cell:nth-child(4) .spend-bar span{width:40%; background:var(--forest-deep);}
+  .spend-cell h4{font-family:'Space Grotesk',sans-serif; font-size:15px; margin:0 0 8px;}
+  .spend-cell p{font-size:12.5px; color:var(--ink-faint); margin:0;}
+  @media (max-width:820px){ .spend-grid{grid-template-columns:repeat(2,1fr);} .spend-cell:nth-child(2){border-right:none;} .spend-cell{border-bottom:1px solid var(--line);} .spend-cell:nth-last-child(-n+2){border-bottom:none;} }
+
+  /* ---------- competencies ---------- */
+  .comp-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .comp-card{
+    background:var(--paper);
+    padding:32px 28px;
+  }
+  section.alt .comp-card{background:var(--paper-raised);}
+  .comp-card h3{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:16px; font-weight:600; margin:0 0 16px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .comp-icon{
+    width:26px; height:26px; border-radius:6px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:12px; color:var(--white); font-weight:700;
+    background:var(--amber);
+  }
+  .comp-card:nth-child(2) .comp-icon{background:var(--forest);}
+  .comp-card:nth-child(3) .comp-icon{background:var(--ink);}
+  .comp-tags{display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0;}
+  .comp-tags li{
+    font-size:12.5px;
+    font-family:'IBM Plex Mono', monospace;
+    background:var(--amber-tint);
+    color:var(--amber-deep);
+    padding:6px 11px;
+    border-radius:var(--radius);
+    transition:transform 0.15s;
+  }
+  .comp-card:nth-child(2) .comp-tags li{background:var(--forest-tint); color:var(--forest-deep);}
+  .comp-card:nth-child(3) .comp-tags li{background:#E7E9EE; color:var(--ink);}
+  .comp-tags li:hover{transform:translateY(-2px);}
+  @media (max-width:760px){ .comp-grid{grid-template-columns:1fr;} }
+
+  /* ---------- proficiency bars ---------- */
+  .prof-wrap{
+    display:grid; grid-template-columns:repeat(2,1fr); gap:16px 48px;
+  }
+  .prof-item{padding:14px 0;}
+  .prof-top{display:flex; justify-content:space-between; margin-bottom:9px; align-items:baseline;}
+  .prof-name{font-size:14px; font-weight:600;}
+  .prof-level{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--amber-deep); letter-spacing:0.06em; text-transform:uppercase;}
+  .prof-track{height:6px; border-radius:4px; background:var(--line); overflow:hidden;}
+  .prof-fill{height:100%; border-radius:4px; background:linear-gradient(90deg, var(--amber), var(--amber-deep));}
+  @media (max-width:700px){ .prof-wrap{grid-template-columns:1fr;} }
+
+  /* ---------- experience / manifest timeline (symmetric center spine) ---------- */
+  .timeline{position:relative; margin-top:8px;}
+  .timeline::before{
+    content:"";
+    position:absolute; left:50%; top:0; bottom:0; width:2px;
+    background:repeating-linear-gradient(to bottom, var(--line) 0px, var(--line) 6px, transparent 6px, transparent 13px);
+    transform:translateX(-1px);
+  }
+  .exp-row{
+    display:grid; grid-template-columns:1fr 60px 1fr;
+    align-items:start;
+    margin-bottom:8px;
+  }
+  .exp-row .exp-card{grid-column:1;}
+  .exp-row.right .exp-card{grid-column:3;}
+  .exp-node-col{
+    grid-column:2; display:flex; justify-content:center; padding-top:30px;
+  }
+  .exp-node{
+    width:14px; height:14px; border-radius:50%;
+    background:var(--paper-raised); border:3px solid var(--amber);
+    position:relative; z-index:2;
+  }
+  .exp-row:nth-child(2) .exp-node{border-color:var(--forest);}
+  .exp-row:nth-child(3) .exp-node{border-color:var(--ink);}
+  .exp-card{
+    background:var(--paper-raised); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px 26px; margin-bottom:50px;
+    box-shadow:var(--shadow-sm);
+    transition:box-shadow 0.25s, transform 0.25s;
+  }
+  .exp-card:hover{box-shadow:var(--shadow-md); transform:translateY(-3px);}
+  .exp-head{
+    display:flex; justify-content:space-between; align-items:baseline;
+    flex-wrap:wrap; gap:8px 16px; margin-bottom:6px;
+  }
+  .exp-role{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:18.5px; font-weight:600;
+  }
+  .exp-period{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px; color:var(--amber-deep);
+    background:var(--amber-tint);
+    padding:3px 9px; border-radius:var(--radius);
+    white-space:nowrap;
+  }
+  .exp-row:nth-child(2) .exp-period{color:var(--forest-deep); background:var(--forest-tint);}
+  .exp-row:nth-child(3) .exp-period{color:var(--ink); background:#E7E9EE;}
+  .exp-org{
+    font-size:13.5px; color:var(--ink-soft); margin-bottom:16px;
+    font-weight:500;
+  }
+  .exp-list{margin:0; padding-left:18px; color:var(--ink-soft); font-size:14px;}
+  .exp-list li{margin-bottom:8px;}
+  .exp-list li::marker{color:var(--amber);}
+  .exp-row:nth-child(2) .exp-list li::marker{color:var(--forest);}
+  .exp-row:nth-child(3) .exp-list li::marker{color:var(--ink-faint);}
+
+  @media (max-width:820px){
+    .timeline::before{left:18px;}
+    .exp-row, .exp-row.right{grid-template-columns:40px 1fr;}
+    .exp-row .exp-card, .exp-row.right .exp-card{grid-column:2;}
+    .exp-node-col{grid-column:1; padding-top:30px;}
+  }
+
+  /* ---------- pull quote ---------- */
+  .quote-block{
+    max-width:760px; margin:0 auto; text-align:center;
+  }
+  .quote-mark{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:64px; line-height:1; color:var(--amber); margin-bottom:6px; font-weight:700;
+  }
+  .quote-block blockquote{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:clamp(20px,2.6vw,28px);
+    font-weight:500; line-height:1.4;
+    margin:0 0 22px; color:var(--ink);
+  }
+  .quote-attr{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--ink-soft); letter-spacing:0.04em;}
+
+  /* ---------- education ---------- */
+  .edu-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  .edu-col{background:var(--paper); padding:34px 30px;}
+  section.alt .edu-col{background:var(--paper-raised);}
+  .edu-col h3{
+    font-family:'Space Grotesk', sans-serif; font-size:16px; margin:0 0 20px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .edu-entry{margin-bottom:18px; padding-bottom:18px; border-bottom:1px dashed var(--line); display:flex; gap:14px;}
+  .edu-entry:last-child{margin-bottom:0; padding-bottom:0; border-bottom:none;}
+  .edu-marker{
+    width:34px; height:34px; border-radius:50%; flex-shrink:0;
+    background:var(--amber-tint); color:var(--amber-deep);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600;
+  }
+  .edu-degree{font-weight:600; font-size:14.5px;}
+  .edu-meta{font-size:12.5px; color:var(--ink-soft); font-family:'IBM Plex Mono',monospace; margin-top:3px;}
+
+  .badge-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px;}
+  .badge{
+    display:flex; align-items:center; gap:12px;
+    background:var(--paper-raised); border:1px solid var(--line); border-radius:var(--radius);
+    padding:14px 16px; transition:border-color 0.2s, transform 0.2s;
+  }
+  section.alt .badge{background:var(--paper);}
+  .badge:hover{border-color:var(--forest); transform:translateY(-2px);}
+  .badge-icon{
+    width:30px; height:30px; border-radius:6px; background:var(--forest-tint); color:var(--forest-deep);
+    display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; font-family:'IBM Plex Mono',monospace;
+    flex-shrink:0;
+  }
+  .badge span{font-size:13px; font-weight:500;}
+  @media (max-width:760px){ .edu-grid{grid-template-columns:1fr;} .badge-grid{grid-template-columns:1fr;} }
+
+  /* ---------- contact / footer ---------- */
+  .contact{
+    text-align:center;
+    padding:100px 0 70px;
+    position:relative;
+    overflow:hidden;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(63,107,87,0.12) 0%, transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(193,134,26,0.14) 0%, transparent 40%);
+  }
+  .contact h2{font-size:clamp(28px,4vw,44px);}
+  .contact p{color:var(--ink-soft); max-width:500px; margin:0 auto 34px; font-size:15.5px;}
+  .contact-links{display:flex; gap:16px; justify-content:center; flex-wrap:wrap;}
+  .contact-chip{
+    display:flex; align-items:center; gap:9px;
+    border:1px solid var(--line); background:var(--paper-raised);
+    padding:13px 20px; border-radius:var(--radius);
+    text-decoration:none; font-size:13.5px; color:var(--ink);
+    font-family:'IBM Plex Mono', monospace;
+    transition:border-color 0.2s, background 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+  .contact-chip:hover{border-color:var(--amber); background:var(--amber-tint); transform:translateY(-3px); box-shadow:var(--shadow-md);}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:28px 0;
+    text-align:center;
+    font-size:12px;
+    color:var(--ink-soft);
+    font-family:'IBM Plex Mono', monospace;
+    background:var(--paper-raised);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="nav-mark"><span class="mark-badge">HS</span>HIMANSHU&nbsp;SHARMA</div>
+    <ul class="nav-links">
+      <li><a href="#about">Milestones</a></li>
+      <li><a href="#spend">Spend</a></li>
+      <li><a href="#competencies">Competencies</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker">
+          <span class="dot"></span>
+          <span class="eyebrow">Ahmedabad, Gujarat, India</span>
+        </div>
+        <h1 class="reveal">Procurement, run like a<br><em>well-audited supply line.</em></h1>
+        <p class="hero-role reveal">Procurement Manager — Strategic Sourcing &amp; Supply Chain / FMCG &amp; Manufacturing</p>
+        <p class="hero-summary reveal">
+          13+ years directing sourcing, category management, and cost optimization across the
+          spices and manufacturing sectors. Currently spearheads a <strong>₹30+ Cr annual spend</strong>
+          at Vasant Masala — holding <strong>18% cost reduction</strong> and <strong>98% on-time delivery</strong>
+          across a 70+ vendor network, backed by SAP MM, Power BI and hands-on P2P discipline.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn-primary" href="mailto:himanshusharma73@ymail.com">Email Himanshu →</a>
+          <a class="btn-secondary" href="tel:+918160266077">+91 81602 66077</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal d1">
+        <div class="hero-card-row">
+          <span class="hero-card-label">Role</span>
+          <span class="hero-card-value">Procurement Manager</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="hero-card-label">Organization</span>
+          <span class="hero-card-value">Vasant Masala Pvt. Ltd.</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="hero-card-label">Annual spend directed</span>
+          <span class="hero-card-value amber">₹30+ Cr</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="hero-card-label">Active vendor base</span>
+          <span class="hero-card-value forest">70+</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="hero-card-label">SLA compliance</span>
+          <span class="hero-card-value amber">98%+</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="hero-card-label">Team led</span>
+          <span class="hero-card-value forest">3 executives</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ticker reveal d2">
+      <div class="ticker-cell">
+        <span class="ticker-num">13+</span>
+        <span class="ticker-label">Years in procurement &amp; supply chain</span>
+      </div>
+      <div class="ticker-cell">
+        <span class="ticker-num">₹30Cr+</span>
+        <span class="ticker-label">Annual spend directed</span>
+      </div>
+      <div class="ticker-cell">
+        <span class="ticker-num">18%</span>
+        <span class="ticker-label">Procurement cost reduction</span>
+      </div>
+      <div class="ticker-cell">
+        <span class="ticker-num">98%</span>
+        <span class="ticker-label">On-time delivery, 70+ vendors</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">01 — Track record</span>
+      <h2>Milestones that moved the ledger.</h2>
+      <p>Six outcomes that define how Himanshu approaches sourcing: consolidate, negotiate, automate, govern, sustain.</p>
+    </div>
+    <div class="milestone-grid reveal">
+      <div class="milestone-card">
+        <span class="milestone-num">M.01</span>
+        <h3>Cost optimization</h3>
+        <p>Slashed annual procurement costs by <strong>18%</strong> through strategic sourcing and vendor consolidation frameworks.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.02</span>
+        <h3>Working capital</h3>
+        <p>Improved working capital availability by <strong>20 days</strong> via strategic renegotiation of vendor payment cycles.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.03</span>
+        <h3>Operational excellence</h3>
+        <p>Sustained <strong>98%+ SLA</strong> compliance and on-time delivery across 70+ critical vendors.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.04</span>
+        <h3>Process automation</h3>
+        <p>Re-engineered SAP MM workflows, cutting Purchase Order cycle time by <strong>30%</strong>.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.05</span>
+        <h3>Vendor governance</h3>
+        <p>Built and audited a base of <strong>70+ vendors</strong> against stringent quality and compliance standards.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.06</span>
+        <h3>Payment discipline</h3>
+        <p>Reduced vendor payment delays by <strong>40%</strong> earlier in career, resetting vendor trust plant-wide.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.07</span>
+        <h3>Audit integrity</h3>
+        <p>Facilitated internal &amp; statutory audits with <strong>zero major</strong> non-compliance findings over 5 years.</p>
+      </div>
+      <div class="milestone-card">
+        <span class="milestone-num">M.08</span>
+        <h3>Team leadership</h3>
+        <p>Leads, mentors and evaluates a high-performing team of <strong>3 procurement</strong> executives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="spend">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">02 — Spend portfolio</span>
+      <h2>Where the ₹30+ Cr goes.</h2>
+      <p>Category ownership spans raw material sourcing through capital procurement — each with its own vendor rhythm and risk profile.</p>
+    </div>
+    <div class="spend-grid reveal">
+      <div class="spend-cell">
+        <div class="spend-bar"><span></span></div>
+        <h4>Raw Spices</h4>
+        <p>Core FMCG input sourcing</p>
+      </div>
+      <div class="spend-cell">
+        <div class="spend-bar"><span></span></div>
+        <h4>Packaging Materials</h4>
+        <p>Primary &amp; secondary packaging</p>
+      </div>
+      <div class="spend-cell">
+        <div class="spend-bar"><span></span></div>
+        <h4>MRO</h4>
+        <p>Maintenance, repair &amp; operations</p>
+      </div>
+      <div class="spend-cell">
+        <div class="spend-bar"><span></span></div>
+        <h4>Capex</h4>
+        <p>Capital equipment &amp; infrastructure</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competencies" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">03 — Core competencies</span>
+      <h2>Where sourcing meets the balance sheet.</h2>
+      <p>A skill set that sits between procurement strategy and financial control — built for category ownership from RFQ to reconciliation.</p>
+    </div>
+    <div class="comp-grid reveal">
+      <div class="comp-card">
+        <h3><span class="comp-icon">SP</span>Sourcing &amp; Procurement</h3>
+        <ul class="comp-tags">
+          <li>Category Management</li><li>Vendor Development &amp; Audits</li><li>Contract Negotiation</li>
+          <li>RFQ / RFP Processing</li><li>Spend Analysis</li><li>Risk Mitigation</li>
+        </ul>
+      </div>
+      <div class="comp-card">
+        <h3><span class="comp-icon">FA</span>Finance &amp; Accounts</h3>
+        <ul class="comp-tags">
+          <li>Budgeting &amp; Costing</li><li>Working Capital Optimization</li><li>GST Compliance</li>
+          <li>Invoice Reconciliation</li><li>Price Benchmarking</li>
+        </ul>
+      </div>
+      <div class="comp-card">
+        <h3><span class="comp-icon">SA</span>Systems &amp; Analytics</h3>
+        <ul class="comp-tags">
+          <li>SAP MM</li><li>Tally Prime</li><li>Advanced MS Excel</li>
+          <li>Power BI</li><li>Process Automation</li><li>COPA</li><li>PGDCA</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:56px;">
+      <div class="prof-wrap reveal">
+        <div class="prof-item">
+          <div class="prof-top"><span class="prof-name">SAP MM</span><span class="prof-level">Expert</span></div>
+          <div class="prof-track"><div class="prof-fill" style="width:92%;"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-top"><span class="prof-name">Strategic Sourcing &amp; Negotiation</span><span class="prof-level">Expert</span></div>
+          <div class="prof-track"><div class="prof-fill" style="width:95%;"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-top"><span class="prof-name">Advanced MS Excel</span><span class="prof-level">Expert</span></div>
+          <div class="prof-track"><div class="prof-fill" style="width:90%;"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-top"><span class="prof-name">Power BI</span><span class="prof-level">Advanced</span></div>
+          <div class="prof-track"><div class="prof-fill" style="width:78%;"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-top"><span class="prof-name">Tally Prime &amp; GST Compliance</span><span class="prof-level">Advanced</span></div>
+          <div class="prof-track"><div class="prof-fill" style="width:82%;"></div></div>
+        </div>
+        <div class="prof-item">
+          <div class="prof-top"><span class="prof-name">Working Capital Optimization</span><span class="prof-level">Advanced</span></div>
+          <div class="prof-track"><div class="prof-fill" style="width:85%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">04 — Professional experience</span>
+      <h2>The route, stop by stop.</h2>
+      <p>From dispatch-floor logistics to directing a ₹30+ Cr sourcing book — each role compounding the last.</p>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="exp-row">
+        <div class="exp-card">
+          <div class="exp-head">
+            <span class="exp-role">Procurement Manager</span>
+            <span class="exp-period mono">2020 — Present</span>
+          </div>
+          <div class="exp-org">Vasant Masala Pvt. Ltd. · Ahmedabad, India</div>
+          <ul class="exp-list">
+            <li>Directs an annual procurement spend of ₹30+ Cr across Raw Spices, Packaging Materials, MRO, and Capex.</li>
+            <li>Cultivated and audited a base of 70+ vendors, sustaining a 98% SLA compliance rate.</li>
+            <li>Negotiated long-term agreements and consolidated vendor networks to drive cost efficiencies and secure supply continuity.</li>
+            <li>Partnered with finance to extend payment terms, improving working capital by 20 days.</li>
+            <li>Streamlined SAP MM processes, cutting PO cycle time by 30% and removing administrative bottlenecks.</li>
+            <li>Leads, mentors, and evaluates a team of 3 procurement executives.</li>
+          </ul>
+        </div>
+        <div class="exp-node-col"><div class="exp-node"></div></div>
+      </div>
+
+      <div class="exp-row right">
+        <div class="exp-node-col"><div class="exp-node"></div></div>
+        <div class="exp-card">
+          <div class="exp-head">
+            <span class="exp-role">Accounts Manager</span>
+            <span class="exp-period mono">2013 — 2019</span>
+          </div>
+          <div class="exp-org">Vasant Masala Pvt. Ltd. · Jhalod, India</div>
+          <ul class="exp-list">
+            <li>Managed plant accounts, budgeting, manufacturing costing, and GST compliance.</li>
+            <li>Oversaw vendor payment processing and end-to-end invoice reconciliation for plant operations.</li>
+            <li>Supported procurement with cost analysis, market price benchmarking, and raw material price forecasting.</li>
+            <li>Accelerated the payment workflow, cutting vendor payment delays by 40% and strengthening vendor relations.</li>
+            <li>Facilitated internal and statutory audits with zero major non-compliance findings across a 5-year tenure.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-card">
+          <div class="exp-head">
+            <span class="exp-role">Executive — Dispatch &amp; Supply Chain</span>
+            <span class="exp-period mono">2012 — 2013</span>
+          </div>
+          <div class="exp-org">Jamnadas Industries · Ahmedabad, India</div>
+          <ul class="exp-list">
+            <li>Executed and tracked day-to-day outward logistics, delivery dispatches, and supply chain timelines for engineering products.</li>
+            <li>Coordinated with plant operations for accurate material alignment, enabling zero-delay dispatch schedules.</li>
+            <li>Assisted leadership in optimizing vehicle turnaround times and on-site inventory coordination.</li>
+          </ul>
+        </div>
+        <div class="exp-node-col"><div class="exp-node"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="quote-block reveal">
+      <div class="quote-mark">“</div>
+      <blockquote>Every rupee saved upstream is working capital returned to the business — sourcing is a finance discipline as much as a supply one.</blockquote>
+      <div class="quote-attr">HIMANSHU R. SHARMA — PROCUREMENT MANAGER, VASANT MASALA</div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">05 — Education &amp; credentials</span>
+      <h2>Foundations behind the numbers.</h2>
+    </div>
+    <div class="edu-grid reveal">
+      <div class="edu-col">
+        <h3>Education</h3>
+        <div class="edu-entry">
+          <div class="edu-marker">BA</div>
+          <div>
+            <div class="edu-degree">Bachelor of Arts (B.A.)</div>
+            <div class="edu-meta">Undergraduate Degree</div>
+          </div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-marker">PG</div>
+          <div>
+            <div class="edu-degree">Post Graduate Diploma in Computer Applications (PGDCA)</div>
+            <div class="edu-meta">Computer Applications</div>
+          </div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-marker">ITI</div>
+          <div>
+            <div class="edu-degree">Computer Operator &amp; Programming Assistant (COPA)</div>
+            <div class="edu-meta">Industrial Training Institute (ITI)</div>
+          </div>
+        </div>
+      </div>
+      <div class="edu-col">
+        <h3>Technical credentials</h3>
+        <div class="badge-grid">
+          <div class="badge"><span class="badge-icon">MM</span><span>SAP MM Modules</span></div>
+          <div class="badge"><span class="badge-icon">XL</span><span>Advanced MS Excel</span></div>
+          <div class="badge"><span class="badge-icon">TP</span><span>Tally Prime &amp; ERP</span></div>
+          <div class="badge"><span class="badge-icon">BI</span><span>Power BI Reporting</span></div>
+          <div class="badge"><span class="badge-icon">GST</span><span>GST Compliance</span></div>
+          <div class="badge"><span class="badge-icon">CO</span><span>COPA Certified</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="eyebrow reveal">06 — Contact</span>
+    <h2 class="reveal" style="margin-top:14px;">Let's talk sourcing strategy.</h2>
+    <p class="reveal">Open to procurement leadership, category management, and strategic sourcing conversations.</p>
+    <div class="contact-links reveal">
+      <a class="contact-chip" href="mailto:himanshusharma73@ymail.com">✉ himanshusharma73@ymail.com</a>
+      <a class="contact-chip" href="tel:+918160266077">☎ +91 81602 66077</a>
+      <span class="contact-chip">📍 Ahmedabad, Gujarat</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Himanshu R. Sharma — Procurement Manager, Strategic Sourcing &amp; Supply Chain
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.1});
+  revealEls.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
